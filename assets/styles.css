@@ -1,0 +1,9 @@
+.rbcm-message {
+    padding: 15px;
+    border: 1px solid #ff6b6b;
+    background-color: #fff0f0;
+    color: #b00000;
+    font-weight: 600;
+    border-radius: 6px;
+    margin: 20px 0;
+}
