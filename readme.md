@@ -2,20 +2,20 @@
 
 A lightweight WordPress plugin that restricts post content based on user roles.
 
-## ✨ Features
+## Features
 - Restrict posts by WordPress user roles
 - Admin UI to select allowed roles per post
 - Custom messages for unauthorized or logged-out users
 - Built using WordPress hooks and PHP
 
-## 🛠️ Tech Stack
+## Tech Stack
 - PHP
 - WordPress APIs & Hooks
 - MySQL (via WordPress DB layer)
 - HTML, CSS
 - Git & GitHub
 
-## 📦 Installation
+## Installation
 1. Clone or download this repository
 2. Place the folder inside:
     wp-content/plugins/
@@ -23,17 +23,17 @@ A lightweight WordPress plugin that restricts post content based on user roles.
 3. Activate **Role-Based Content Manager** from WordPress Admin → Plugins
 4. Edit any post and select allowed roles from the sidebar
 
-## ⚙️ How It Works
+## How It Works
 - Uses WordPress `add_meta_boxes` to provide an admin UI for role selection.
 - Stores allowed roles using post meta.
 - Hooks into `the_content` filter to control content visibility.
 - Validates user roles using WordPress capability APIs.
 
-## 📸 Usage
+## Usage
 - Select roles allowed to view a post
 - Logged-out or unauthorized users see a custom message
 
-## 📸 Screenshots
+## Screenshots
 
 ### Plugin Activated
 ![Plugin Activated](screenshots/plugin-activated.png)
